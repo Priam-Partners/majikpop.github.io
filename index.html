@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <title>Priam Partners — Accompagnement stratégique des dirigeants</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Priam Partners, cabinet de conseil basé à Lille, accompagne dirigeants, entrepreneurs et familles : opérations de capital, structuration, gouvernance, transmission." />
+  <meta name="description" content="Priam Partners, cabinet de conseil basé à Lille, accompagne dirigeants, familles et investisseurs du non coté : opérations de capital, création de valeur, direction de transition, restructuring, transmission." />
   <link rel="canonical" href="https://priamandco.com/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:url" content="https://priamandco.com/" />
   <meta property="og:title" content="Priam Partners — Conseil et investissement aux côtés des dirigeants" />
-  <meta property="og:description" content="Opérations de capital, structuration, gouvernance, transmission. Lille · France." />
+  <meta property="og:description" content="Opérations de capital, création de valeur, direction de transition, transmission. Lille · France." />
   <meta property="og:image" content="https://priamandco.com/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,6 +24,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="fonts/inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="obf.js"></script>
+  <!-- Mesure d'audience Umami (sans cookies) : remplacer REMPLACER_PAR_ID par l'identifiant du site, puis décommenter -->
+  <!-- <script defer src="https://cloud.umami.is/script.js" data-website-id="REMPLACER_PAR_ID" data-domains="priamandco.com"></script> -->
   <link rel="stylesheet" href="fonts.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"Priam Partners","url":"https://priamandco.com/","logo":"https://priamandco.com/logo-pp.png","image":"https://priamandco.com/og-image.jpg","foundingDate":"2017","address":{"@type":"PostalAddress","streetAddress":"28 rue Delannoy","postalCode":"59160","addressLocality":"Lille","addressCountry":"FR"},"areaServed":"FR"}
@@ -418,6 +420,115 @@
       .meta { font-size: 9.5px; }
     }
 
+    /* Content sections */
+    .sections {
+      border-top: 1px solid var(--hair2);
+      padding: clamp(40px, 6vw, 72px) 0 clamp(32px, 5vw, 56px);
+      display: grid;
+      gap: clamp(48px, 7vw, 88px);
+    }
+    .block-head {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: clamp(20px, 5vw, 72px);
+      align-items: end;
+      margin-bottom: clamp(22px, 3vw, 34px);
+    }
+    @media (max-width: 880px) { .block-head { grid-template-columns: 1fr; } }
+    .block-head h2 {
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: clamp(28px, 3.4vw, 44px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 14px 0 0;
+    }
+    .block-head h2 em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--teal);
+    }
+    .block-head p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--mute);
+      max-width: 52ch;
+    }
+    .cards {
+      display: grid;
+      gap: 1px;
+      background: var(--hair2);
+      border: 1px solid var(--hair2);
+    }
+    .cards.c2 { grid-template-columns: repeat(2, 1fr); }
+    .cards.c3 { grid-template-columns: repeat(3, 1fr); }
+    .cards.c5 { grid-template-columns: repeat(5, 1fr); }
+    @media (max-width: 1080px) { .cards.c5 { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 880px) {
+      .cards.c2, .cards.c3, .cards.c5 { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--bg);
+      padding: clamp(20px, 2.4vw, 30px);
+    }
+    .card .num {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: 0.22em;
+      color: var(--teal);
+    }
+    .card h3 {
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin: 12px 0 10px;
+    }
+    .card .fig {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 26px;
+      color: var(--teal);
+      margin: 10px 0 8px;
+      line-height: 1.1;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--mute);
+    }
+    .impact {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: clamp(20px, 5vw, 72px);
+      align-items: start;
+      padding: clamp(24px, 3vw, 36px);
+      background: var(--bg2);
+      border-left: 2px solid var(--teal);
+    }
+    @media (max-width: 880px) { .impact { grid-template-columns: 1fr; } }
+    .impact h2 {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(26px, 3vw, 38px);
+      line-height: 1.15;
+      color: var(--ink);
+      margin: 14px 0 0;
+    }
+    .impact p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--ink);
+      max-width: 56ch;
+    }
+    footer .legal-links .li { margin-left: 0; }
+
     /* Entrance */
     @keyframes rise {
       from { opacity: 0; transform: translateY(14px); }
@@ -470,14 +581,14 @@
         <div class="rule rise d4"></div>
 
         <div class="rise d5">
-          <a class="cal-btn" href="https://cal.eu/fabien-pessot" target="_blank" rel="noopener">
+          <a class="cal-btn" href="https://cal.eu/fabien-pessot" target="_blank" rel="noopener" data-umami-event="prise-rdv">
             <span data-i18n="calLabel">Prendre rendez-vous</span>
             <span class="cal-arrow">→</span>
           </a>
           <div class="note" data-i18n="calNote">Choisissez directement un créneau dans l'agenda.</div>
           <div class="alt-contact">
             <span data-i18n="orWrite">Ou écrire à</span>
-            <a class="mail-link" href="#" data-c="mail" data-subject="Prise de contact — Priam Partners" data-i18n-subject="subject"><span data-c-text="mail">f.pessot (arobase) priamandco.com</span></a>
+            <a class="mail-link" href="#" data-umami-event="email" data-c="mail" data-subject="Prise de contact — Priam Partners" data-i18n-subject="subject"><span data-c-text="mail">f.pessot (arobase) priamandco.com</span></a>
           </div>
         </div>
       </section>
@@ -504,6 +615,77 @@
       </aside>
     </main>
 
+    <div class="sections">
+      <!-- Pour qui -->
+      <section aria-labelledby="h-audience">
+        <div class="block-head">
+          <div>
+            <div class="eyebrow" data-i18n="audEyebrow">Pour qui</div>
+            <h2 id="h-audience" data-i18n-html="audTitle">Deux publics,<br /><em>un même regard.</em></h2>
+          </div>
+          <p data-i18n="audIntro">Le point de vue d'un dirigeant qui a aussi été du côté des investisseurs, et celui d'un investisseur qui a aussi tenu les commandes.</p>
+        </div>
+        <div class="cards c2">
+          <div class="card">
+            <div class="num">A</div>
+            <h3 data-i18n="aud1Title">Dirigeants et familles</h3>
+            <p data-i18n="aud1Text">Opérations de capital, structuration, gouvernance, transmission. Un interlocuteur qui parle le langage des banques et des fonds, au service de celui qui décide.</p>
+          </div>
+          <div class="card">
+            <div class="num">B</div>
+            <h3 data-i18n="aud2Title">Investisseurs du non coté</h3>
+            <p data-i18n="aud2Text">Fonds, family offices, club deals. Due diligence opérationnelle, création de valeur dans les participations, mandats de transition quand une équipe doit être renforcée.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interventions -->
+      <section aria-labelledby="h-services">
+        <div class="block-head">
+          <div>
+            <div class="eyebrow" data-i18n="svcEyebrow">Interventions</div>
+            <h2 id="h-services" data-i18n-html="svcTitle">Du comité d'investissement<br /><em>au terrain.</em></h2>
+          </div>
+          <p data-i18n="svcIntro">Missions ponctuelles, temps partagé ou transition à plein temps, selon le moment de l'entreprise.</p>
+        </div>
+        <div class="cards c5">
+          <div class="card"><div class="num">01</div><h3 data-i18n="svc1Title">Opérations de capital</h3><p data-i18n="svc1Text">Levée de fonds, acquisition, cession, build-up, transmission.</p></div>
+          <div class="card"><div class="num">02</div><h3 data-i18n="svc2Title">Création de valeur</h3><p data-i18n="svc2Text">Operating partner : plan à 100 jours, pilotage de la performance, gouvernance.</p></div>
+          <div class="card"><div class="num">03</div><h3 data-i18n="svc3Title">Direction de transition</h3><p data-i18n="svc3Text">DAF, direction de la transformation, direction générale.</p></div>
+          <div class="card"><div class="num">04</div><h3 data-i18n="svc4Title">Restructuring</h3><p data-i18n="svc4Text">Plan de trésorerie, négociation avec les partenaires financiers, retournement.</p></div>
+          <div class="card"><div class="num">05</div><h3 data-i18n="svc5Title">Due diligence</h3><p data-i18n="svc5Text">Revue de business plan, due diligence financière et opérationnelle.</p></div>
+        </div>
+      </section>
+
+      <!-- Références -->
+      <section aria-labelledby="h-refs">
+        <div class="block-head">
+          <div>
+            <div class="eyebrow" data-i18n="refEyebrow">Références</div>
+            <h2 id="h-refs" data-i18n-html="refTitle">Des PME de moins de 20&nbsp;M€<br /><em>aux ETI de 500&nbsp;M€.</em></h2>
+          </div>
+          <p data-i18n="refIntro">Quelques situations rencontrées en tant que dirigeant, administrateur ou conseil.</p>
+        </div>
+        <div class="cards c3">
+          <div class="card"><div class="num" data-i18n="ref1Tag">Mode · Retail</div><div class="fig" data-i18n="ref1Fig">500 M€</div><p data-i18n="ref1Text">Pilotage de la transformation d'une enseigne nationale : digitalisation, nouveaux modèles, gouvernance transversale. Membre du board.</p></div>
+          <div class="card"><div class="num" data-i18n="ref2Tag">Santé · Build-up</div><div class="fig" data-i18n="ref2Fig">3 acquisitions</div><p data-i18n="ref2Text">Structuration et intégration de trois acquisitions en moins de dix-huit mois dans un réseau national de cabinets.</p></div>
+          <div class="card"><div class="num" data-i18n="ref3Tag">Restauration · Multi-sites</div><div class="fig" data-i18n="ref3Fig">250 M€</div><p data-i18n="ref3Text">Direction générale d'une chaîne de brasseries-restaurants : autonomie vis-à-vis de la holding, siège et international restructurés.</p></div>
+          <div class="card"><div class="num" data-i18n="ref4Tag">Brasserie · Distribution</div><div class="fig" data-i18n="ref4Fig">&lt; 20 M€</div><p data-i18n="ref4Text">Direction financière et développement d'un groupe intégré, de la production à l'hôtellerie-restauration, sur six ans.</p></div>
+          <div class="card"><div class="num" data-i18n="ref5Tag">Capital-investissement</div><div class="fig" data-i18n="ref5Fig">Operating partner</div><p data-i18n="ref5Text">Accompagnement des participations d'un fonds régional PME et ETI : due diligences, business plans, création de valeur.</p></div>
+          <div class="card"><div class="num" data-i18n="ref6Tag">Restructuring</div><div class="fig" data-i18n="ref6Fig">Cash &amp; banques</div><p data-i18n="ref6Text">Prévisions de trésorerie et négociations bancaires pour des groupes industriels en difficulté.</p></div>
+        </div>
+      </section>
+
+      <!-- Impact -->
+      <section class="impact" aria-labelledby="h-impact">
+        <div>
+          <div class="eyebrow" data-i18n="impEyebrow">Impact</div>
+          <h2 id="h-impact" data-i18n="impTitle">La rentabilité et l'impact se pilotent ensemble.</h2>
+        </div>
+        <p data-i18n="impText">Empreinte environnementale, emploi local, traçabilité des approvisionnements : suivis avec la même rigueur que la trésorerie, ces indicateurs protègent la valeur autant qu'ils en créent. C'est aussi ce que regardent désormais les investisseurs.</p>
+      </section>
+    </div>
+
     <footer class="rise d5">
       <div class="tags" data-i18n-group="tags">
         <span data-i18n="tag1">Conseil</span><span class="sep">/</span>
@@ -513,7 +695,7 @@
       </div>
       <div class="right">
         <span data-i18n="copyright">© MMXVII–MMXXVI Priam Partners · Lille</span> · <a href="#" data-c="mail" style="color:inherit; text-decoration: none; border-bottom: 1px solid var(--hair);"><span data-c-text="mail">f.pessot (arobase) priamandco.com</span></a>
-        <div class="legal-links"><a href="/mentions-legales.html" data-i18n="legal">Mentions légales</a> · <a href="/confidentialite.html" data-i18n="privacy">Confidentialité</a></div>
+        <div class="legal-links"><a href="https://www.linkedin.com/in/fabien-pessot-59a59125/" target="_blank" rel="noopener" data-umami-event="linkedin">LinkedIn</a> · <a href="/mentions-legales.html" data-i18n="legal">Mentions légales</a> · <a href="/confidentialite.html" data-i18n="privacy">Confidentialité</a></div>
       </div>
     </footer>
 
@@ -536,7 +718,34 @@
             copyright: '© MMXVII–MMXXVI Priam Partners · Lille',
             calLabel: 'Prendre rendez-vous',
             calNote: "Choisissez directement un créneau dans l'agenda.", orWrite: 'Ou écrire à',
-            legal: 'Mentions légales', privacy: 'Confidentialité'
+            legal: 'Mentions légales', privacy: 'Confidentialité',
+            audEyebrow: 'Pour qui',
+            audTitle: 'Deux publics,<br /><em>un même regard.</em>',
+            audIntro: "Le point de vue d'un dirigeant qui a aussi été du côté des investisseurs, et celui d'un investisseur qui a aussi tenu les commandes.",
+            aud1Title: 'Dirigeants et familles',
+            aud1Text: 'Opérations de capital, structuration, gouvernance, transmission. Un interlocuteur qui parle le langage des banques et des fonds, au service de celui qui décide.',
+            aud2Title: 'Investisseurs du non coté',
+            aud2Text: "Fonds, family offices, club deals. Due diligence opérationnelle, création de valeur dans les participations, mandats de transition quand une équipe doit être renforcée.",
+            svcEyebrow: 'Interventions',
+            svcTitle: "Du comité d'investissement<br /><em>au terrain.</em>",
+            svcIntro: "Missions ponctuelles, temps partagé ou transition à plein temps, selon le moment de l'entreprise.",
+            svc1Title: 'Opérations de capital', svc1Text: 'Levée de fonds, acquisition, cession, build-up, transmission.',
+            svc2Title: 'Création de valeur', svc2Text: 'Operating partner : plan à 100 jours, pilotage de la performance, gouvernance.',
+            svc3Title: 'Direction de transition', svc3Text: 'DAF, direction de la transformation, direction générale.',
+            svc4Title: 'Restructuring', svc4Text: 'Plan de trésorerie, négociation avec les partenaires financiers, retournement.',
+            svc5Title: 'Due diligence', svc5Text: 'Revue de business plan, due diligence financière et opérationnelle.',
+            refEyebrow: 'Références',
+            refTitle: 'Des PME de moins de 20&nbsp;M€<br /><em>aux ETI de 500&nbsp;M€.</em>',
+            refIntro: 'Quelques situations rencontrées en tant que dirigeant, administrateur ou conseil.',
+            ref1Tag: 'Mode · Retail', ref1Fig: '500 M€', ref1Text: "Pilotage de la transformation d'une enseigne nationale : digitalisation, nouveaux modèles, gouvernance transversale. Membre du board.",
+            ref2Tag: 'Santé · Build-up', ref2Fig: '3 acquisitions', ref2Text: 'Structuration et intégration de trois acquisitions en moins de dix-huit mois dans un réseau national de cabinets.',
+            ref3Tag: 'Restauration · Multi-sites', ref3Fig: '250 M€', ref3Text: "Direction générale d'une chaîne de brasseries-restaurants : autonomie vis-à-vis de la holding, siège et international restructurés.",
+            ref4Tag: 'Brasserie · Distribution', ref4Fig: '< 20 M€', ref4Text: "Direction financière et développement d'un groupe intégré, de la production à l'hôtellerie-restauration, sur six ans.",
+            ref5Tag: 'Capital-investissement', ref5Fig: 'Operating partner', ref5Text: "Accompagnement des participations d'un fonds régional PME et ETI : due diligences, business plans, création de valeur.",
+            ref6Tag: 'Restructuring', ref6Fig: 'Cash &amp; banques', ref6Text: 'Prévisions de trésorerie et négociations bancaires pour des groupes industriels en difficulté.',
+            impEyebrow: 'Impact',
+            impTitle: "La rentabilité et l'impact se pilotent ensemble.",
+            impText: "Empreinte environnementale, emploi local, traçabilité des approvisionnements : suivis avec la même rigueur que la trésorerie, ces indicateurs protègent la valeur autant qu'ils en créent. C'est aussi ce que regardent désormais les investisseurs."
           },
           en: {
             tag: 'Strategic advisory for leaders',
@@ -554,7 +763,34 @@
             copyright: '© MMXVII–MMXXVI Priam Partners · Lille',
             calLabel: 'Book a meeting',
             calNote: 'Pick a slot directly in the calendar.', orWrite: 'Or write to',
-            legal: 'Legal notice', privacy: 'Privacy'
+            legal: 'Legal notice', privacy: 'Privacy',
+            audEyebrow: 'Who we work with',
+            audTitle: 'Two audiences,<br /><em>one perspective.</em>',
+            audIntro: 'The view of an executive who has sat on the investor side, and of an investor who has run companies.',
+            aud1Title: 'Business owners and families',
+            aud1Text: 'Capital transactions, structuring, governance, succession. An advisor who speaks the language of banks and funds, working for the person who decides.',
+            aud2Title: 'Private market investors',
+            aud2Text: 'Funds, family offices, club deals. Operational due diligence, value creation in portfolio companies, interim mandates when a team needs strengthening.',
+            svcEyebrow: 'What we do',
+            svcTitle: 'From the investment committee<br /><em>to the shop floor.</em>',
+            svcIntro: "One-off assignments, part-time or full-time interim roles, depending on where the company stands.",
+            svc1Title: 'Capital transactions', svc1Text: 'Fundraising, acquisitions, disposals, build-ups, succession.',
+            svc2Title: 'Value creation', svc2Text: 'Operating partner: 100-day plan, performance management, governance.',
+            svc3Title: 'Interim management', svc3Text: 'CFO, transformation officer, general management.',
+            svc4Title: 'Restructuring', svc4Text: 'Cash planning, negotiations with lenders, turnarounds.',
+            svc5Title: 'Due diligence', svc5Text: 'Business plan reviews, financial and operational due diligence.',
+            refEyebrow: 'Track record',
+            refTitle: 'From SMEs under €20m<br /><em>to €500m mid-caps.</em>',
+            refIntro: 'A few situations handled as an executive, board member or advisor.',
+            ref1Tag: 'Fashion · Retail', ref1Fig: '€500m', ref1Text: 'Led the transformation of a national fashion retailer: digital, new business models, cross-functional governance. Board member.',
+            ref2Tag: 'Healthcare · Build-up', ref2Fig: '3 acquisitions', ref2Text: 'Structured and integrated three acquisitions in under eighteen months within a national network of practices.',
+            ref3Tag: 'Restaurants · Multi-site', ref3Fig: '€250m', ref3Text: 'CEO of a brewpub chain: independence from the holding company, HQ and international operations restructured.',
+            ref4Tag: 'Brewing · Distribution', ref4Fig: '< €20m', ref4Text: 'Finance and development of an integrated group, from production to hospitality, over six years.',
+            ref5Tag: 'Private equity', ref5Fig: 'Operating partner', ref5Text: 'Supported the portfolio of a regional SME and mid-cap fund: due diligence, business plans, value creation.',
+            ref6Tag: 'Restructuring', ref6Fig: 'Cash &amp; lenders', ref6Text: 'Cash forecasts and bank negotiations for industrial groups in distress.',
+            impEyebrow: 'Impact',
+            impTitle: 'Profitability and impact are managed together.',
+            impText: 'Environmental footprint, local jobs, supply chain traceability: tracked as rigorously as cash, these indicators protect value as much as they create it. Investors now look at them too.'
           }
         };
 
